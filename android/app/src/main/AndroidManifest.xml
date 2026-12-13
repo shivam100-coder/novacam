@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+ <uses-permission android:name="android.permission.CAMERA"/>
+ <uses-permission android:name="android.permission.RECORD_AUDIO"/>
+ <uses-feature android:name="android.hardware.camera.any" android:required="true"/>
+ <uses-feature android:name="android.hardware.camera" android:required="false"/>
+ <uses-feature android:name="android.hardware.microphone" android:required="false"/>
+ <application android:label="NovaCam" android:icon="@drawable/lens" android:allowBackup="false" android:theme="@android:style/Theme.Material.NoActionBar">
+  <meta-data android:name="flutterEmbedding" android:value="2"/>
+  <activity android:name=".MainActivity" android:screenOrientation="portrait" android:exported="true" android:hardwareAccelerated="true" android:configChanges="orientation|screenSize|keyboardHidden|keyboard|uiMode|density|locale|layoutDirection|fontScale|smallestScreenSize|screenLayout">
+   <intent-filter>
+    <action android:name="android.intent.action.MAIN"/>
+    <category android:name="android.intent.category.LAUNCHER"/>
+   </intent-filter>
+  </activity>
+ </application>
+</manifest>
