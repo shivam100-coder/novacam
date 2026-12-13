@@ -1,0 +1,8 @@
+build/
+.dart_tool/
+.gradle/
+android/local.properties
+wrapper-init/
+*.p12
+*.jks
+*.apk
